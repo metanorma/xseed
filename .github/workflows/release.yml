@@ -1,8 +1,10 @@
 name: release
 
 permissions:
+permissions:
   contents: write
   packages: write
+  pull-requests id-token: write
 
 on:
   workflow_dispatch:
