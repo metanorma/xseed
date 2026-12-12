@@ -31,7 +31,7 @@ module Xseed
 
       xml do
         root "element"
-        namespace "http://www.w3.org/2001/XMLSchema", "xs"
+        namespace Lutaml::Xml::W3c::XsNamespace
 
         map_attribute "name", to: :name
         map_attribute "type", to: :type
